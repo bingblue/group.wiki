@@ -1,6 +1,6 @@
 ---------------------------------------------------------------------------------
 
-群官网，将使用nodejs技术开发，欢迎各位喜欢 JAVA、Android、Hadoop、JQuery、NodeJS、html5、WEB前端开发、Canvas游戏、NodeJS，等各种技术高手，菜鸟加入本群。
+群官网，将使用nodejs技术开发，欢迎各位喜欢 JAVA、Android、NodeJS、Hadoop、JQuery、html5、WEB前端开发、Canvas游戏，等各种技术高手，菜鸟加入本群。
 
 **群名称** ： JAVA、Android、WEB、前端
 
